@@ -1,0 +1,9 @@
+streamlit
+chromadb==0.5.4
+langchain
+langchain-community
+langchain-text-splitters
+sentence-transformers
+requests
+PyPDF2
+tqdm
